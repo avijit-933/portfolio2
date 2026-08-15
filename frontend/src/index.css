@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #00E5FF;
+  --secondary: #7B61FF;
+  --accent: #00FFB3;
+}
+
+* { scroll-behavior: smooth; }
+
+html.dark body {
+  background-color: #050816;
+  color: #E8EBFF;
+}
+html:not(.dark) body {
+  background-color: #F5F7FF;
+  color: #0B0D1A;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  cursor: none;
+}
+
+@media (max-width: 768px) {
+  body { cursor: auto; }
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+::selection {
+  background: var(--primary);
+  color: #050816;
+}
+
+/* Glassmorphism utility */
+.glass {
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+html:not(.dark) .glass {
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(11, 13, 26, 0.08);
+}
+
+.text-gradient {
+  background: linear-gradient(120deg, #00E5FF, #7B61FF, #00FFB3);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #00E5FF, #7B61FF);
+  border-radius: 8px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}

@@ -1,0 +1,117 @@
+{
+  "profile": {
+    "name": "Avijit Patra",
+    "role": "AI Engineer | Data Science Enthusiast | Full Stack Developer",
+    "tagline": "Building Intelligent Systems with AI, Machine Learning, Computer Vision & RAG Technologies.",
+    "summary": "B.Tech student passionate about Artificial Intelligence, Machine Learning, Data Science, Computer Vision, and Full Stack Development. Enjoys building real-world AI solutions that solve practical problems. Goal is to become an AI Engineer and Data Scientist working on impactful AI products.",
+    "stats": [
+      { "label": "Internships", "value": "2+" },
+      { "label": "Certificates", "value": "6+" },
+      { "label": "Focus", "value": "AI & ML" },
+      { "label": "Hackathons", "value": "Winner" }
+    ],
+    "email": "avijit93326@gmail.com",
+    "linkedin": "https://linkedin.com/in/avijit-patra-723672326",
+    "github": "https://github.com/avijit-933",
+    "resumeUrl": "/resume/Resume.docx",
+    "photoUrl": "/certificates/photo.jpeg"
+  },
+  "education": [
+    {
+      "degree": "B.Tech - Computer Science & Engineering",
+      "institute": "GIFT Autonomous College",
+      "detail": "Current CGPA: 8.95",
+      "year": "2024 - 2028"
+    },
+    {
+      "degree": "Higher Secondary",
+      "institute": "Wisdom Higher Secondary School",
+      "detail": "Percentage: 83%",
+      "year": "2024"
+    },
+    {
+      "degree": "Secondary",
+      "institute": "Dantan High School",
+      "detail": "Percentage: 81%",
+      "year": "2022"
+    }
+  ],
+  "internships": [
+    {
+      "organization": "OCAC (Odisha Computer Application Centre)",
+      "duration": "June 2025 - July 2025",
+      "technologies": ["Python", "NumPy", "Pandas", "Data Analysis"],
+      "projects": [],
+      "logoUrl": "/certificates/logo.jpeg",
+      "certificateUrl": "/certificates/internship1.png"
+    },
+    {
+      "organization": "OCAC (Odisha Computer Application Centre)",
+      "duration": "May 2026 - June 2026",
+      "technologies": ["Artificial Intelligence", "Machine Learning", "Deep Learning", "RAG", "Computer Vision", "OpenCV", "NLP"],
+      "projects": [
+        { "name": "Attendance System using OpenCV", "features": ["Face Recognition", "Attendance Tracking", "OpenCV", "Python"] },
+        { "name": "RAG Chatbot Project", "features": ["PDF Chat", "FAISS", "LangChain", "Gemini API", "Retrieval Augmented Generation"] }
+      ],
+      "logoUrl": "/certificates/logo.jpeg",
+      "certificateUrl": "/certificates/intern2.jpeg"
+    }
+  ],
+  "skills": {
+    "Programming": ["Python", "Java", "JavaScript", "C"],
+    "AI & Machine Learning": ["Machine Learning", "Deep Learning", "Computer Vision", "NLP", "RAG"],
+    "Data Science": ["NumPy", "Pandas", "Matplotlib", "Scikit-Learn"],
+    "Web Development": ["React", "HTML", "CSS", "Tailwind CSS", "FastAPI"],
+    "Tools": ["Git", "GitHub", "VS Code", "Docker", "MySQL"]
+  },
+  "certifications": [
+    { "name": "Joy of Computing Using Python", "issuer": "NPTEL - IIT Ropar", "date": "2024", "credentialId": "NPTEL24CS001", "certificateUrl": "/certificates/python.png", "credentialUrl": "https://drive.google.com/file/d/1SCCxl2Ss2_HoLBpUkxcchOG3KqX-9PwW/view?usp=drivesdk" },
+    { "name": "Introduction to Industry 4.0 and Internet of Things", "issuer": "NPTEL - IIT Kharagpur", "date": "2024", "credentialId": "NPTEL24IOT002", "certificateUrl": "/certificates/industry.png", "credentialUrl": "/certificates/industry.png" },
+    { "name": "AI Fluency Framework & Foundations", "issuer": "Anthropic", "date": "2025", "credentialId": "ANT-AIFL-2025", "certificateUrl": "/certificates/c2.png", "credentialUrl": "https://verify.skilljar.com/c/kpmnhw8v52or" },
+    { "name": "Claude 101", "issuer": "Anthropic", "date": "2025", "credentialId": "ANT-C101-2025", "certificateUrl": "/certificates/c1.png", "credentialUrl": "https://verify.skilljar.com/c/aq77p3tbzz4f" },
+    { "name": "The Complete Python Bootcamp", "issuer": "Udemy", "date": "2023", "credentialId": "UDM-PYB-2023", "certificateUrl": "/certificates/udemy.png", "credentialUrl": "/certificates/udemy.png" },
+    { "name": "Introduction to HTML , CSS & JS", "issuer": "Coursera", "date": "2023", "credentialId": "CRS-HTML-2023", "certificateUrl": "/certificates/cousera.png", "credentialUrl": "/certificates/cousera.png" }
+    
+  ],
+  "projects": [
+    {
+      "name": "AI Interview Platform",
+      "description": "An AI-powered interview preparation platform that conducts intelligent mock interviews, analyzes responses, generates feedback, and helps candidates improve interview performance.",
+      "photo": "/certificates/p12.jpg",
+      "stack": {
+        "Frontend": ["React", "Tailwind CSS"],
+        "Backend": ["FastAPI"],
+        "Database": ["MySQL"],
+        "AI": ["Gemini API", "LangChain", "FAISS", "Whisper"]
+      },
+      "features": ["AI Interviewer", "Resume Analysis", "Voice Interaction", "Feedback Generation", "Interview Reports", "RAG Based Q&A", "Emotion Analysis", "Webcam Monitoring"],
+      "liveUrl": "",
+      "codeUrl": "https://github.com/avijit-933/NextRound-AI.git"
+    },
+    {
+      "name": "Attendance System using OpenCV",
+      "description": "A computer-vision based attendance system that automatically detects and recognizes student faces to mark attendance in real time.",
+      "photo": "/certificates/p2.jpg",
+      "stack": { "Tech": ["Python", "OpenCV", "Face Recognition"] },
+      "features": ["Automated Attendance", "Face Detection", "Student Tracking"],
+      "liveUrl": "",
+      "codeUrl": "https://github.com/avijit-933/attendence_system_usingML.git"
+    },
+    {
+      "name": "RAG Chatbot",
+      "description": "A retrieval-augmented generation chatbot that lets users chat with their PDF documents using vector search and an LLM.",
+      "photo": "/certificates/p3.jpg",
+      "stack": { "Tech": ["LangChain", "FAISS", "Gemini", "FastAPI"] },
+      "features": ["PDF Chat", "Context Retrieval", "AI Answers"],
+      "liveUrl": "",
+      "codeUrl": "https://github.com/avijit-933/rag-Project.git"
+    }
+  ],
+  "hackathons": [
+    {
+      "event": "GIET HackFest 2.0",
+      "achievement": "First Position Winner",
+      "linkedinUrl": "https://linkedin.com/in/avijitpatra"
+    }
+  ]
+}
