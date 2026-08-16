@@ -41,7 +41,7 @@ app = FastAPI(title="Avijit Patra Portfolio API", version="1.0.0")
 
 # --- CORS -------------------------------------------------------------------
 # In production, replace "*" with your actual frontend origin(s).
-ALLOWED_ORIGINS = os.getenv("ALLOWED_ORIGINS", "https://portfolio2-brown-sigma.vercel.app/").split(",")
+ALLOWED_ORIGINS = os.getenv("ALLOWED_ORIGINS", "https://portfolio2-brown-sigma.vercel.app").split(",")
 
 app.add_middleware(
     CORSMiddleware,
