@@ -1,7 +1,7 @@
 // Central place for talking to the FastAPI backend.
 // Set VITE_API_URL in a .env file to point at your deployed backend,
 // e.g. VITE_API_URL=https://api.avijitpatra.dev
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000'
+const API_URL = import.meta.env.VITE_API_URL || 'https://avijit-portfolio-backend.onrender.com'
 
 export async function sendContactMessage(payload) {
   const res = await fetch(`${API_URL}/api/contact`, {
